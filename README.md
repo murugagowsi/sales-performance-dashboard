@@ -1,4 +1,4 @@
-# sales-performance-dashboard# Sales Performance Dashboard (Power BI)
+# Sales Performance Dashboard (Power BI)
 
 A six-page Power BI dashboard analyzing 10 sample sales orders from January to May 2025.
 
